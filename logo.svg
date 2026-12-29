@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 58">
+<defs>
+<linearGradient id="w" gradientUnits="userSpaceOnUse" x1="0" y1="-14" x2="0" y2="24"><stop offset="0" stop-color="#fff"/><stop offset=".62" stop-color="#e4ebf1"/><stop offset=".63" stop-color="#b4c2ce"/><stop offset="1" stop-color="#dbe4eb"/></linearGradient>
+<linearGradient id="y" gradientUnits="userSpaceOnUse" x1="0" y1="-14" x2="0" y2="24"><stop offset="0" stop-color="#fff3a8"/><stop offset=".62" stop-color="#ffd52e"/><stop offset=".63" stop-color="#ffb300"/><stop offset="1" stop-color="#ffcf2e"/></linearGradient>
+<radialGradient id="b" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ff9a86"/><stop offset=".4" stop-color="#e8301f"/><stop offset="1" stop-color="#8f1410"/></radialGradient>
+<g id="the"><path d="M0-9V20H9M0 0H9" transform="translate(10 27)"/><path d="M0-13V20M0 0H16V20" transform="translate(30.5 27)"/><path d="M16 20H0V0H16V10H0" transform="translate(58.0 27)"/></g><g id="arcade"><path d="M1 0H16V20H0V10H16" transform="translate(85.5 27)"/><path d="M0 20V0H12" transform="translate(113.0 27)"/><path d="M16 0H0V20H16" transform="translate(136.5 27)"/><path d="M1 0H16V20H0V10H16" transform="translate(164.0 27)"/><path d="M16-8V20H0V0H16" transform="translate(191.5 27)"/><path d="M16 20H0V0H16V10H0" transform="translate(219.0 27)"/></g>
+</defs>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g stroke="#07090b" stroke-width="14"><use href="#the" y="2"/><use href="#arcade" y="2"/></g>
+<g stroke-width="8"><use href="#the" y="3" stroke="#5d6c79"/><use href="#arcade" y="3" stroke="#a85a00"/><use href="#the" stroke="url(#w)"/><use href="#arcade" stroke="url(#y)"/></g>
+</g>
+<circle cx="207.5" cy="12" r="10.5" fill="#07090b"/><circle cx="207.5" cy="12" r="8" fill="url(#b)"/>
+</svg>

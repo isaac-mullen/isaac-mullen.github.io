@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; form-action 'self'; base-uri 'none'">
+<title>thearcade</title>
+<meta name="description" content="Homemade browser games, all in one place.">
+<meta property="og:title" content="thearcade">
+<meta property="og:description" content="Homemade browser games, all in one place.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="games.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body id="front">
+<header>
+  <a id="logo" href="index.html"><img src="logo.svg" alt="thearcade" width="245" height="58"></a>
+  <form id="search" action="index.html" role="search">
+    <input type="search" name="q" aria-label="Search games" placeholder="Search games" maxlength="60">
+    <button>Go</button>
+  </form>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="index.html?show=new">New</a>
+    <a href="index.html?show=all">All games</a>
+    <a href="index.html" id="random">Random game!</a>
+  </nav>
+</header>
+<div id="columns">
+  <main><noscript><p class="notice">This site needs JavaScript to list its games.</p></noscript></main>
+  <aside></aside>
+</div>
+<footer>Every game on this site is homemade.</footer>
+</body>
+</html>
