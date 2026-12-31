@@ -22,7 +22,7 @@ You need a keyboard to play.`,
       ['R', 'Restart'],
       ['Backspace', 'Back to the tracks'],
     ],
-    play: 'https://isaac-mullen.itch.io/daily-race',
+    play: 'https://isaac-mullen.itch.io/browser-racer',
     featured: true,
   },
 ];
