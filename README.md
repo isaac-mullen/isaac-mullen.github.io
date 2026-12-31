@@ -36,6 +36,5 @@ put the text in `"double quotes"` or in `` `backticks` ``.
 | `index.html`, `game.html` | The front page and the page of one game |
 | `style.css`, `logo.svg`, `icon.png` | The look |
 
-The site uses no cookies and stores nothing. It shares its address, and so its browser
-storage, with games such as <https://isaac-mullen.github.io/browser_racer/>, so it should
-never clear that storage.
+The games themselves live on itch.io. The site only links to them, uses no cookies and stores
+nothing.
