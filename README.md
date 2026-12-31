@@ -13,7 +13,7 @@ It is plain HTML, CSS and JavaScript on GitHub Pages. Nothing needs to be built 
 
 | Part | What it is |
 |---|---|
-| `id` | The name in the address, such as `daily-race`. It must be different for every game and is best never changed. |
+| `id` | The name in the address, such as `browser-racer`. It must be different for every game and is best never changed. |
 | `title` | The name of the game |
 | `genre` | Any word. A new one gets its own line in the sidebar. |
 | `added` | The date, as `2026-12-28`. It decides the order, and a game is marked "New!" for 30 days. |
